@@ -1,8 +1,13 @@
 <app-menu></app-menu>
 
-
+<div class="home-welcome" aria-label="Boas vindas">
+  <section>
+    <h1>Bem-vindo ao Sistemas de Dados Ford!</h1>
+    @if (this.usuario !== null) {
+    <span><strong>{{usuario.nome}}</strong>, tenha um bom dia!</span>
+    }
+  </section>
+</div>
 <div class="imagem">
-    
-    <img src="ranger.png" alt="" />
-
+  <img src="ranger.png" alt="" />
 </div>
